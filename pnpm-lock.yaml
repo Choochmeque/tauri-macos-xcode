@@ -19,7 +19,7 @@ importers:
         version: 1.7.1
       plist:
         specifier: ^5.0.0
-        version: 5.1.2
+        version: 5.2.2
       tinyglobby:
         specifier: ^0.2.17
         version: 0.2.17
@@ -1291,8 +1291,8 @@ packages:
     resolution: {integrity: sha512-qcJu88Q2IWqJsDD529JKMdwGm/dvInW4HvQnRwiH9JtihJvzGOscDtHE3x1pBKeUOTysQ8kVmLnJ2kJu7yhcGA==}
     engines: {node: '>=12'}
 
-  plist@5.1.2:
-    resolution: {integrity: sha512-sAsRKAzFGIdewBCE1IptS7Ncvi0JTjTkFrhjwjT6dDS+R3PIrSLosErSJCfpfnpJ1v5lRh7ZLQnERZnEiUDj/A==}
+  plist@5.2.2:
+    resolution: {integrity: sha512-RbXXDtOw7DlOUi2yDP0b9TBF67AV1LHDp6uR6hCLxJ08WI4TKCt7PqcFNKtOWNG9t3la1CEZ6cn0GMcnYXFBaA==}
     engines: {node: '>=18'}
 
   postcss@8.5.34:
@@ -2637,7 +2637,7 @@ snapshots:
 
   picomatch@4.0.7: {}
 
-  plist@5.1.2:
+  plist@5.2.2:
     dependencies:
       '@xmldom/xmldom': 0.9.12
       xmlbuilder: 15.1.1
